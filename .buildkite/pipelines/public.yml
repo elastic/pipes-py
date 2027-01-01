@@ -1,6 +1,6 @@
 ---
 agents:
-  image: "docker.elastic.co/appex-qa/qaf:latest@sha256:26f99b0ba329c0c480b46a630888a888af543c8fd1358c0506548b715a02287f"
+  image: "docker.elastic.co/appex-qa/qaf:latest@sha256:36e154ac25deef753e93165c36256f741e9ca36bbbf1cbf8a401050ae81c1cc3"
 
 steps:
   - group: "ec.users"
